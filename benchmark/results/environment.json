@@ -1,0 +1,8 @@
+{
+  "image": "sha256:9ab33287b034f3b6a614aaf3b4ad7dc2f1b7415d29038e875218cbf97d8633ce",
+  "cpuset": "0,1,2,3",
+  "memory": "2g",
+  "erl_flags": "+S 4:4 +SDcpu 4 +SDio 10 +A 2",
+  "kernel": "7.0.0-43-generic",
+  "docker": "29.9.3"
+}
